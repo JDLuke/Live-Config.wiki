@@ -1,4 +1,4 @@
-#Welcome to the Live-Config wiki!
+# Welcome to the Live-Config wiki!
 
 Live Configuration is a lightweight key-value data provider which relies on a backing persistent event store.  As of this writing Apache Kafka is the only supported store.
 
